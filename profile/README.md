@@ -17,6 +17,11 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/argvus/argvus-logo/refs/heads/main/svg/ARGVUS-banner.svg" width="540">
 </div>
+<div align="center">
+
+**An [OrbitBits](https://orbitbits.com) project.**
+
+</div>
 
 **Founded:** Aug 5, 2025 &nbsp;|&nbsp;
 **Type:** Organization &nbsp;|&nbsp;
@@ -25,7 +30,7 @@
 
 ### Socials
 
-- 🌐 **Website:** [argvus.org](https://argvus.github.io)
+- 🌐 **Website:** [argvus.github.io](https://argvus.github.io)
 - 🦊 **GitLab (Mirror):**  [@argvus](https://gitlab.com/argvus)
 - 💬 **Telegram Channel:** [@argvusdesktop](https://t.me/argvusdesktop)
 - 📢 **Telegram Community:** [@argvuscommunity](https://t.me/argvuscommunity)
