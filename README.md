@@ -25,7 +25,7 @@
 
 ### Socials
 
-- 🌐 **Website:** [argvus.org](https://argvus.github.io)
+- 🌐 **Website:** [argvus.orbitbits.com](https://argvus.orbitbits.com)
 - 🦊 **GitLab (Mirror):**  [@argvus](https://gitlab.com/argvus)
 - 💬 **Telegram Channel:** [@argvusdesktop](https://t.me/argvusdesktop)
 - 📢 **Telegram Community:** [@argvuscommunity](https://t.me/argvuscommunity)
