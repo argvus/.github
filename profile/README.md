@@ -40,5 +40,9 @@
 <!-- - 🦋 **Bluesky:** [@](https://bsky.app/profile/) -->
 <!-- - 𝕏 **X:**   [@](https://x.com/) -->
 
+### Security
+
+- 🔐 **Security Policy:** [SECURITY.md](https://github.com/argvus/.github/blob/main/SECURITY.md) — ARGVUS packages are tested, built and signed by [OrbitBits](https://orbitbits.com).
+
 ---
 *© ΛRGVUS · 2026 - Made with 💜 for the open source community*
