@@ -24,8 +24,7 @@
 </div>
 
 **Founded:** Aug 5, 2025 &nbsp;|&nbsp;
-**Type:** Organization &nbsp;|&nbsp;
-**Area:** Technology / Development / Software
+**Area:** Desktop / Development / Software
 
 
 ### Socials
